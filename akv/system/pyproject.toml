@@ -10,7 +10,7 @@ requires-python = ">=3.12,<3.13"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 dependencies = [
-    "sglang==0.5.20+akv",
+    "sglang==1.0.0",
     "sglang-router==0.3.2+akv",
     "mooncake-transfer-engine-cuda13==0.3.13",
 ]
